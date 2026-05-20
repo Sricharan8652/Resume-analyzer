@@ -145,15 +145,6 @@ resume-analyzer/
 
 ---
 
-## 👨‍💻 Author
-
-**Anirodh Padhy**
-
-- 💼 Aspiring AI/ML Engineer  
-- 💻 GitHub: (www.linkedin.com/in/anirodh-padhy-ab3455315)  
-- 🔗 LinkedIn: (https://github.com/Anirodh-Padhy/moodtune-ai)
-
----
 
 ## ⭐ If you like this project
 
